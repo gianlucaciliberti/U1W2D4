@@ -85,7 +85,18 @@ console.log(myNameJoined);
 
 const today = new Date();
 console.log(today);
-console.log(today.getDate(), today.getMonth(), today.getFullYear());
+console.log(today.getDate());
 
 const myBirthDay = new Date(2001, 0, 27); //i mesi sono 0 based, gennaio è 0, fabbraio 1 e cosi via.
 console.log(myBirthDay);
+
+//MATH
+console.log(Math.max(3,7,1,15))
+
+// Math.floor arrotonda per difetto, Math.ceil arrotonda per eccesso
+//Math.round arrotonda correttamente all'intero più vicino
+
+//Math.random() ritorna un numero decimale casuale fra 0 e 1
+let myCasualNumber = Math.floor(Math.random() * 11); //calcola da 0 e 10
+// let myCasualNumber = math.floor(math.random()*10)+1; calcola da 1 a 10
+console.log(myCasualNumber);
