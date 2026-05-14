@@ -71,3 +71,21 @@ for (let i = 0; i < 8; i++) {
     count.innerHTML += `<li> ${contatore()} </li>`;
 }
 
+let myName = 'Gianluca Ciliberti'
+console.log(myName.includes('B')); //se b nella stringa è scritta in minuscolo, restituisce false.
+
+console.log(myName.indexOf('Cil'));//restituisce solo la prima posizione
+console.log(myName.slice(6, 10)); //restituisce da valore 6 a 9
+
+const myNameArray = myName.split(' '); // se lo split è ' ', separa le singole parole, se '' separa ogni lettera.
+console.log(myNameArray);
+
+let myNameJoined = myNameArray.join().replaceAll(',' , ' ');
+console.log(myNameJoined);
+
+const today = new Date();
+console.log(today);
+console.log(today.getDate(), today.getMonth(), today.getFullYear());
+
+const myBirthDay = new Date(2001, 0, 27); //i mesi sono 0 based, gennaio è 0, fabbraio 1 e cosi via.
+console.log(myBirthDay);
